@@ -1,0 +1,15 @@
+========== SALES ANALYTICS ==========
+Total sales: 100
+Total revenue: 18533.25
+Average check: 264.76
+
+Most popular product: Pen
+Highest revenue category: Electronics
+
+Top 5 products:
+1. Laptop - 4300.00
+2. Phone - 3860.00
+3. Tablet - 1940.00
+4. Monitor - 1580.00
+5. Headphones - 930.00
+=====================================
